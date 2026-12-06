@@ -19,6 +19,7 @@ Memory.variable = {
   finished_run = {pointer = Memory.VPOINTERS.MAIN, offset = 0xB96C, size = 1},
   fade = {pointer = Memory.VPOINTERS.MAIN, offset = 0x6270, size = 2},
   ghost_input = {pointer = Memory.VPOINTERS.MAIN, offset = 0x6346, size = 2},
+  player_input = {pointer = Memory.VPOINTERS.MAIN, offset = 0x62EA, size = 2},
   camera_pointer = {pointer = Memory.VPOINTERS.MAIN, offset = 0xB72C, size = 4},
 
   live_ghost = {pointer = Memory.VPOINTERS.RACE, offset = 0x23C9B74, size = 4},

@@ -29,6 +29,7 @@ function Program.main(pointer, dataBuffer)
     data.time_lap = memory.readdword(pointer[1] + 0x18)
     data.finished_run = Memory.readVariable(Memory.variable.finished_run)
     data.ghost_input = Memory.readVariable(Memory.variable.ghost_input)
+    data.player_input = Memory.readVariable(Memory.variable.player_input)
     data.fade = Memory.readVariable(Memory.variable.fade)
 
     data.turning_loss = memory.readdwordsigned(pointer[2] + 0x2D4)

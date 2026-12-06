@@ -13,6 +13,8 @@ CustomHud = {
 
 CustomHud.Items.input_display.draw = function(data)
 
+  if data == nil then return end
+
   local fade = 0
 
   if Config.Settings.MISC.disable_input_display_after_finish_race then
@@ -24,9 +26,9 @@ CustomHud.Items.input_display.draw = function(data)
   local colors = Config.Settings.INPUT_DISPLAY_COLORS
   local scale = Config.Settings.CUSTOM_HUD.input_display.scale
 
-  local j = Input.getJoypad()
+  local j = Input.getGhostInput(data.player_input)
 
-  if data ~= nil and Config.Settings.HACKS.live_ghost and Config.Settings.HACKS_EXTRA_BUTTONS.display_inputs and data.finished_run == 0 then
+  if Config.Settings.HACKS.live_ghost and Config.Settings.HACKS_EXTRA_BUTTONS.display_inputs and data.finished_run == 0 then
     j = Input.getGhostInput(data.ghost_input)
   end
 
